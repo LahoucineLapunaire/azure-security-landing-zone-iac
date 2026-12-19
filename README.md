@@ -45,4 +45,4 @@ Conventional Commits is a lightweight specification for writing consistent, mach
 | `test` | Validation tests, policy/rule test fixtures | `test(policy): add storage public access denial case` |
 
 # Technologies & Notions
-a
+
