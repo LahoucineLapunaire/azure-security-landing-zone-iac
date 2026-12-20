@@ -44,5 +44,17 @@ Conventional Commits is a lightweight specification for writing consistent, mach
 | `refactor` | Code restructuring without changing behavior | `refactor(iam): extract RBAC role assignments` |
 | `test` | Validation tests, policy/rule test fixtures | `test(policy): add storage public access denial case` |
 
-# Technologies & Notions
-a
+# Technologies
+
+| Technologies | Definition | Provider | Open-Source |
+| :--- | :--- | :--- | :--- |
+| `Terraform` | Infrastructure-as-Code that use configuration files (.tf) to declare, version, review and provision cloud resources | IBM (HashiCorp) | No |
+| `Checkov` | Static-analysis security scanner for IaC | Palo Alto Networks (Bridgecrew) | Yes |
+| `Dependabot` | Automated code scanner for secrets and dependencies detection | GitHub | Yes |
+
+# Notions
+| Technologies | Definition |
+| :--- | :--- |
+| `Manifest` | Configuration file that declare what dependencies the project wants |
+| `Pin` | Explicit version constraint that lock a dependency to a specify version |
+| `Lockfile` | Record of the exact versions that are resolved and installed on a machine |
